@@ -1,0 +1,6 @@
+/solari
+/src/*.o
+/tests/test_json
+/tests/test_station_board
+/install_mobile.sh
+.DS_Store
