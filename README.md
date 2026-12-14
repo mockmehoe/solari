@@ -29,9 +29,8 @@ make
 
 przy pierwszym uruchomieniu, jeśli `SOLARI_API_KEY` nie jest ustawiony,
 aplikacja poprosi o wklejenie klucza. zapisze go w
-`~/.config/solari/api-key` z uprawnieniami tylko dla bieżącego użytkownika
-i doda do konfiguracji powłoki wpis wczytujący klucz przy kolejnych sesjach.
-możesz też ustawić `SOLARI_API_KEY` samodzielnie przed uruchomieniem:
+`~/.config/solari/api-key` z uprawnieniami tylko dla bieżącego użytkownika.
+możesz też ustawić `SOLARI_API_KEY` samodzielnie przed uruchomieniem, np. w CI:
 
 ```sh
 export SOLARI_API_KEY='twój-klucz-api'

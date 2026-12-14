@@ -551,7 +551,7 @@ int open_data_init(OpenDataClient *client, char *error, size_t error_size) {
     const char *key = getenv("SOLARI_API_KEY");
     if (key == NULL || key[0] == '\0') {
         set_error(error, error_size,
-                  "brak klucza api. ustaw zmienną SOLARI_API_KEY i uruchom aplikację ponownie");
+                  "brak klucza api. skonfiguruj go w ~/.config/solari/api-key lub ustaw SOLARI_API_KEY");
         return 0;
     }
     for (const char *character = key; *character != '\0'; character++) {
